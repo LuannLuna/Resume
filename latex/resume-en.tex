@@ -74,13 +74,13 @@
 
 %------- SUMMARY -------
 \section*{Professional Summary}
-Senior iOS Engineer (8+ yrs) who led BeSafe's incremental UIKit$\rightarrow$SwiftUI migration --- 200+ SwiftUI views, 25 Swift Packages, and the networking, session, and background-execution layers behind them --- and shipped it to the App Store on the contractual deadline. Cut search latency 78\% (900ms $\rightarrow$ 200ms) at LTK and led war-room triage for a launch-blocking crash affecting 1.5M+ Petz users. Strong in Swift 6 strict concurrency, SwiftUI + Observation, and ADR-driven architecture, with hands-on ownership of testing (Swift Testing, XCTest, Maestro) and CI/CD.
+Senior iOS Engineer (8+ yrs) who led BeSafe's incremental UIKit$\rightarrow$SwiftUI migration (200+ SwiftUI views, 25 Swift Packages, and the networking, session, and background-execution layers behind them) and shipped it to the App Store on the contractual deadline. Cut search latency 78\% (900ms $\rightarrow$ 200ms) at LTK and led war-room triage for a production crash affecting all 1.5M+ Petz users. Strong in Swift 6 strict concurrency, SwiftUI + Observation, and ADR-driven architecture, with hands-on ownership of testing (Swift Testing, XCTest, Maestro) and CI/CD.
 
 \vspace{0.3em}
 \noindent\textbf{Shipped to production:} G1, GE, Dafiti, Kanui, Tricae, Next, Petz, LTK, BeSafe.
 
 \vspace{0.3em}
-\noindent\textbf{Public project:} \href{https://github.com/LuannLuna/BudgetLens}{BudgetLens} --- SwiftUI app for exploring a bundled budget snapshot and discussing it with any LLM via a user-supplied API key; layered Swift package, Keychain-isolated credentials, Swift Testing + XCUITest.
+\noindent\textbf{Public project:} \href{https://github.com/LuannLuna/BudgetLens}{BudgetLens}: SwiftUI app for exploring a bundled budget snapshot and discussing it with any LLM via a user-supplied API key; layered Swift package, Keychain-isolated credentials, Swift Testing + XCUITest.
 
 %------- EXPERIENCE -------
 \section*{Experience}
@@ -88,19 +88,19 @@ Senior iOS Engineer (8+ yrs) who led BeSafe's incremental UIKit$\rightarrow$Swif
 \begin{itemize}[leftmargin=0.15in, label={}]
     \resumeSubheading
         {Senior iOS Software Engineer}{Jun 2026 -- Nov 2026}
-        {BeSafe --- contract (first release + App Store approval)}{}
+        {BeSafe, contract (first release + App Store approval)}{}
         \begin{itemize}
-            \resumeItem{Led the incremental UIKit/MVC $\rightarrow$ SwiftUI + Clean Architecture migration --- NavigationStack routers, \mbox{@Observable} state, async/await --- ending with 200+ SwiftUI views and only 5 UIKit controllers; all SwiftUI views shipped with VoiceOver and Dynamic Type support}
+            \resumeItem{Led the incremental UIKit/MVC $\rightarrow$ SwiftUI + Clean Architecture migration with NavigationStack routers, \mbox{@Observable} state, and async/await, ending with 200+ SwiftUI views and only 5 UIKit controllers; all SwiftUI views shipped with VoiceOver and Dynamic Type support}
             \resumeItem{Modularized the app into 25 local Swift Packages with CI-enforced boundaries, including a tokenized, Figma-generated design system and localization-ready strings; set architecture direction through ADRs and team-wide code reviews}
             \resumeItem{Owned networking, session, and background execution end to end: REST client with interceptors and automatic token refresh, Keychain-backed credentials, APNs/BGTask triggers, and Firebase/RevenueCat integration}
             \resumeItem{Diagnosed a cross-process race between the app and its background extension that caused deterministic logouts; redesigned token storage into a single source of truth}
             \resumeItem{Built the quality and release pipeline: 3,000+ Swift Testing cases, 270 snapshot baselines, 45+ on-device Maestro end-to-end flows, GitHub Actions PR validation, and nightly Fastlane/match TestFlight releases}
-            \resumeItem{Instrumented structured Firebase telemetry with PII stripped, turning unreproducible field bugs into queryable data --- used to diagnose Wi-Fi/cellular network-recovery failures}
+            \resumeItem{Instrumented structured Firebase telemetry with PII stripped, turning unreproducible field bugs into queryable data used to diagnose Wi-Fi/cellular network-recovery failures}
         \end{itemize}
 
     \resumeSubheading
         {Senior iOS Software Engineer}{Oct 2025 -- Apr 2026}
-        {Hi-Tech Talents --- contracted to LikeToKnow.It (LTK)}{}
+        {Hi-Tech Talents, contracted to LTK (LikeToKnow.It), a US creator-commerce app}{}
         \begin{itemize}
             \resumeItem{Consolidated 3 legacy search endpoints behind a unified async/await data layer in a Swift 6 strict-concurrency codebase, cutting search response time 78\% (900ms $\rightarrow$ 200ms)}
             \resumeItem{Designed and shipped 3 SwiftUI components as Swift Packages in the LTK design system, powering the rebuilt search experience end to end in a mixed UIKit/SwiftUI codebase}
@@ -109,16 +109,16 @@ Senior iOS Engineer (8+ yrs) who led BeSafe's incremental UIKit$\rightarrow$Swif
 
     \resumeSubheading
         {Senior iOS Software Engineer}{Aug 2022 -- Sep 2025}
-        {Sebratec --- contracted to Petz}{}
+        {Sebratec, contracted to Petz, one of Brazil's largest pet retailers}{}
         \begin{itemize}
             \resumeItem{Architected the loyalty program module (MVVM + Clean Architecture) with Combine in a few reactive flows; shipped it as Petz's first production SwiftUI flow with real business logic, driving 1,000+ organic sales in week one}
-            \resumeItem{Led war-room triage for a production crash affecting the full 1.5M+ user base --- traced it to a misconfigured remote config value and restored service in $\sim$3 hours; triaged 12 top-occurrence crashes via Crashlytics and Instruments, sustaining $\sim$99\% crash-free sessions}
+            \resumeItem{Led war-room triage for a production crash affecting the full 1.5M+ user base: traced it to a misconfigured remote config value and restored service in $\sim$3 hours; triaged 12 top-occurrence crashes via Crashlytics and Instruments, sustaining $\sim$99\% crash-free sessions}
             \resumeItem{Led a UIKit$\rightarrow$SwiftUI migration across 8 screens with a two-developer team, cutting feature delivery time from 3 months to 1.5 and establishing SwiftUI as the team standard}
         \end{itemize}
 
     \resumeSubheading
         {iOS Engineer / Digital Solutions Architect}{Jul 2021 -- Jun 2022}
-        {Capgemini --- contracted to Next}{}
+        {Capgemini, contracted to Next, Bradesco's digital bank}{}
         \begin{itemize}
             \resumeItem{Prototyped a redesigned RxSwift authentication flow at NEXT, replacing upfront permission loading with on-demand privilege escalation and cutting login time from 4.2s to 1.5s in the validation environment. Aligned the design with the client's Principal Engineer and documented the login lifecycle in UML and sequence diagrams}
             \resumeItem{Partnered with the Chat squad to integrate the SDK behind Bia, NEXT's virtual assistant, contributing code review and bug triage for the bot-to-human handoff}
@@ -127,11 +127,11 @@ Senior iOS Engineer (8+ yrs) who led BeSafe's incremental UIKit$\rightarrow$Swif
 
     \resumeSubheading
         {Mid-Level iOS Developer}{Oct 2019 -- Jun 2021}
-        {Dextra Digital --- contracted to Globo and Dafiti}{}
+        {Dextra Digital, contracted to Globo (G1, ge) and Dafiti Group}{}
         \begin{itemize}
-            \resumeItem{Built geolocation-based news discovery with UIKit, CoreLocation, MapKit, and GraphQL, doubling average session time from 4.2 to 8.7 minutes}
+            \resumeItem{Built geolocation-based news discovery for G1 and ge with UIKit, CoreLocation, MapKit, and GraphQL, doubling average session time from 4.2 to 8.7 minutes}
             \resumeItem{Raised test coverage from 18\% to 67\% with XCTest and Quick/Nimble, preventing 25+ production bugs over 18 months}
-            \resumeItem{Implemented security fixes in Objective-C across Dafiti, Kanui, and Tricae --- session control and cryptographic protections required for credit-card compliance}
+            \resumeItem{Implemented security fixes in Objective-C across Dafiti, Kanui, and Tricae, covering session control and cryptographic protections required for credit-card compliance}
         \end{itemize}
 
     \resumeSubheading
