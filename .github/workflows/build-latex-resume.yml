@@ -27,6 +27,7 @@ jobs:
         with:
           root_file: resume-en.tex
           working_directory: latex
+          latexmk_use_xelatex: true
           latexmk_use_lualatex: false
           latexmk_shell_escape: false
 
@@ -35,6 +36,7 @@ jobs:
         with:
           root_file: resume-pt.tex
           working_directory: latex
+          latexmk_use_xelatex: true
           latexmk_use_lualatex: false
           latexmk_shell_escape: false
 
