@@ -10,7 +10,7 @@ São Luís, Brazil (GMT-3) | Remote US/EU/LATAM overlap
 
 ## Professional Summary
 
-Senior iOS Engineer (8+ yrs) who led BeSafe's incremental UIKit→SwiftUI migration (200+ SwiftUI views, 25 Swift Packages, and the networking, session, and background-execution layers behind them) and shipped it to the App Store on the contractual deadline. Cut search latency 78% (900ms → 200ms) at LTK and led war-room triage for a production crash affecting all 1.5M+ Petz users. Strong in Swift 6 strict concurrency, SwiftUI + Observation, and ADR-driven architecture, with hands-on ownership of testing (Swift Testing, XCTest, Maestro) and CI/CD.
+Senior iOS Engineer (8+ yrs) who led BeSafe's incremental UIKit→SwiftUI migration (100+ SwiftUI views, 25 Swift Packages, and the networking, session, and background-execution layers behind them) and shipped it to the App Store on the contractual deadline. Cut search latency 78% (900ms → 200ms) at LTK and led war-room triage for a production crash affecting all 1.5M+ Petz users. Strong in Swift 6 strict concurrency, SwiftUI + Observation, and ADR-driven architecture, with hands-on ownership of testing (Swift Testing, XCTest, Maestro) and CI/CD.
 
 **Shipped to production:** G1, GE, Dafiti, Kanui, Tricae, Next, Petz, LTK, BeSafe.
 
@@ -23,11 +23,11 @@ Senior iOS Engineer (8+ yrs) who led BeSafe's incremental UIKit→SwiftUI migrat
 ### Senior iOS Software Engineer
 **BeSafe, contract (first release + App Store approval)** | Jun 2026 – Nov 2026
 
-- Led the incremental UIKit/MVC → SwiftUI + Clean Architecture migration with NavigationStack routers, @Observable state, and async/await, ending with 200+ SwiftUI views and only 5 UIKit controllers; all SwiftUI views shipped with VoiceOver and Dynamic Type support
+- Led the incremental UIKit/MVC → SwiftUI + Clean Architecture migration with NavigationStack routers, @Observable state, and async/await, ending with 100+ SwiftUI views and only 5 UIKit controllers; all SwiftUI views shipped with VoiceOver and Dynamic Type support
 - Modularized the app into 25 local Swift Packages with CI-enforced boundaries, including a tokenized, Figma-generated design system and localization-ready strings; set architecture direction through ADRs and team-wide code reviews
 - Owned networking, session, and background execution end to end: REST client with interceptors and automatic token refresh, Keychain-backed credentials, APNs/BGTask triggers, and Firebase/RevenueCat integration
 - Diagnosed a cross-process race between the app and its background extension that caused deterministic logouts; redesigned token storage into a single source of truth
-- Built the quality and release pipeline: 3,000+ Swift Testing cases, 270 snapshot baselines, 45+ on-device Maestro end-to-end flows, GitHub Actions PR validation, and nightly Fastlane/match TestFlight releases
+- Built the quality and release pipeline: 1,000+ automated tests with Swift Testing, 200+ snapshot scenarios, dozens of on-device Maestro end-to-end flows, GitHub Actions PR validation, and nightly Fastlane/match TestFlight releases
 - Instrumented structured Firebase telemetry with PII stripped, turning unreproducible field bugs into queryable data used to diagnose Wi-Fi/cellular network-recovery failures
 
 ### Senior iOS Software Engineer
